@@ -1,0 +1,84 @@
+<svg width="600" height="380" viewBox="0 0 600 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="emailBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E131F" />
+      <stop offset="100%" stop-color="#161C2C" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="20" fill="url(#emailBg)" stroke="#232B3E" stroke-width="1.5"/>
+
+  <!-- Top Badge -->
+  <g transform="translate(30, 24)">
+    <rect width="230" height="24" rx="6" fill="#0050FF" fill-opacity="0.18" stroke="#0050FF" stroke-opacity="0.4"/>
+    <text x="115" y="16" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" text-anchor="middle">TARGETED OUTBOUND FUNNEL PIPELINE</text>
+  </g>
+
+  <!-- Horizontal Step Process -->
+  <!-- Step 1: ICP Research -->
+  <g transform="translate(30, 70)">
+    <rect width="115" height="120" rx="12" fill="#151A27" stroke="#232B3E" stroke-width="1.5"/>
+    <text x="14" y="26" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="800">STEP 01</text>
+    <text x="14" y="48" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700">ICP List Build</text>
+    <text x="14" y="70" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Verified contacts</text>
+    <text x="14" y="86" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Zero bounce rate</text>
+    <text x="14" y="104" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="9">100% Validated</text>
+  </g>
+
+  <path d="M 152 130 L 168 130" stroke="#0050FF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 2: Warm Copywriting -->
+  <g transform="translate(175, 70)">
+    <rect width="115" height="120" rx="12" fill="#151A27" stroke="#232B3E" stroke-width="1.5"/>
+    <text x="14" y="26" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="800">STEP 02</text>
+    <text x="14" y="48" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700">Daily Inbound</text>
+    <text x="14" y="70" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">High-reply angles</text>
+    <text x="14" y="86" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Domain warming</text>
+    <text x="14" y="104" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="9">Inbox Landed</text>
+  </g>
+
+  <path d="M 297 130 L 313 130" stroke="#0050FF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 3: Conversational Sequences -->
+  <g transform="translate(320, 70)">
+    <rect width="115" height="120" rx="12" fill="#151A27" stroke="#232B3E" stroke-width="1.5"/>
+    <text x="14" y="26" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="800">STEP 03</text>
+    <text x="14" y="48" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700">Nurture Flow</text>
+    <text x="14" y="70" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Multi-touch follow</text>
+    <text x="14" y="86" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Direct responses</text>
+    <text x="14" y="104" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="9">Active Replies</text>
+  </g>
+
+  <path d="M 442 130 L 458 130" stroke="#0050FF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 4: Booked Meeting -->
+  <g transform="translate(465, 70)">
+    <rect width="105" height="120" rx="12" fill="#0050FF" stroke="#60A5FA" stroke-width="1.5"/>
+    <text x="12" y="26" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="800">STEP 04</text>
+    <text x="12" y="48" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800">Booked Demo</text>
+    <text x="12" y="70" fill="#DBEAFE" font-family="'Inter', sans-serif" font-size="10">Decision maker</text>
+    <text x="12" y="86" fill="#DBEAFE" font-family="'Inter', sans-serif" font-size="10">On calendar</text>
+    <text x="12" y="104" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700">QUALIFIED ✓</text>
+  </g>
+
+  <!-- Live Output Simulation Card -->
+  <g transform="translate(30, 215)">
+    <rect width="540" height="135" rx="14" fill="#121826" stroke="#0050FF" stroke-opacity="0.4" stroke-width="1.5"/>
+    
+    <g transform="translate(20, 18)">
+      <circle cx="16" cy="16" r="16" fill="#10B981" fill-opacity="0.2"/>
+      <path d="M11 16L15 20L22 12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="14" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">New Sales Discovery Meeting Booked</text>
+      <text x="44" y="30" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="10">Target: VP of Growth • $5M+ ARR SaaS Platform</text>
+    </g>
+
+    <line x1="20" y1="62" x2="520" y2="62" stroke="#232B3E" stroke-width="1"/>
+
+    <g transform="translate(20, 78)">
+      <text x="0" y="16" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="11">📅 Scheduled: Thursday, 2:00 PM EST</text>
+      <text x="0" y="36" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="11">🎯 Acquisition Channel: Zero To One Cold Outreach Sequence #4</text>
+      <rect x="360" y="4" width="140" height="34" rx="8" fill="#0050FF"/>
+      <text x="430" y="25" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" text-anchor="middle">CALENDAR SYNCED ✓</text>
+    </g>
+  </g>
+</svg>

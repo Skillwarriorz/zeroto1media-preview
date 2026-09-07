@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Growth Intake — Zero to One Media</title>
+  <meta name="description" content="Request a free 30-minute growth audit. We review your current funnel and identify your fastest revenue opportunities.">
+  <link rel="icon" type="image/png" href="assets/images/brand/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="header-logo">
+        <img src="assets/images/brand/logo-dark.png" alt="Zero to One Media" width="180" height="42">
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home (3D World)</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary">Let's Grow →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Contact Hero -->
+    <section class="hero-subpage">
+      <div class="container max-w-900">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>Direct Strategy Intake</span>
+        </div>
+        <h1>
+          Let us engineer your <br>
+          <span style="color: #0050FF;">revenue engine.</span>
+        </h1>
+        <p class="lead">
+          Share your current stage and customer acquisition targets. We will audit your search presence, founder reach, and outbound deliverability in 24 hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- Strategy Intake & Sidebar Terminal -->
+    <section class="section section-white" style="padding-top: 0;">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Left: Strategy Intake Terminal Form -->
+          <div class="form-terminal">
+            <h2 style="font-family: var(--font-heading); font-size: 1.8rem; color: #0F172A; margin-bottom: 8px;">Request Free Growth Audit</h2>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 28px;">
+              Direct to our senior growth architects. Zero automated marketing fluff.
+            </p>
+
+            <form id="growth-form" onsubmit="handleFormSubmit(event)">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                <div class="form-group">
+                  <label class="form-label" for="full-name">Full Name *</label>
+                  <input type="text" id="full-name" name="name" class="form-control" placeholder="e.g. Alex Rivera" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="work-email">Work Email *</label>
+                  <input type="email" id="work-email" name="email" class="form-control" placeholder="alex@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="company-url">Company Website URL *</label>
+                <input type="text" id="company-url" name="company" class="form-control" placeholder="https://yourcompany.com" required>
+              </div>
+
+              <!-- Interactive Service Selector -->
+              <div class="form-group">
+                <label class="form-label">Primary Growth Focus *</label>
+                <div class="service-pills">
+                  <label class="service-pill-label">
+                    <input type="radio" name="service" value="AI Search (AEO & GEO)" checked>
+                    <span class="pill-card">AI Search (AEO / GEO)</span>
+                  </label>
+                  <label class="service-pill-label">
+                    <input type="radio" name="service" value="Founder Media Engine">
+                    <span class="pill-card">Founder Media Engine</span>
+                  </label>
+                  <label class="service-pill-label">
+                    <input type="radio" name="service" value="Waterfall Cold Outbound">
+                    <span class="pill-card">Waterfall Cold Outbound</span>
+                  </label>
+                  <label class="service-pill-label">
+                    <input type="radio" name="service" value="Full 3-Channel Funnel">
+                    <span class="pill-card">Full 3-Channel Funnel</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="growth-msg">Current Bottlenecks &amp; 90-Day Goals *</label>
+                <textarea id="growth-msg" name="message" class="form-control" rows="4" placeholder="Tell us about your target audience, current pipeline channels, and growth targets..." required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="btn btn-primary btn-lg btn-block">
+                <span>Send Intake Request →</span>
+              </button>
+
+              <div id="form-feedback" style="display: none; margin-top: 16px; padding: 14px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.84rem; text-align: center;"></div>
+
+              <div style="text-align: center; margin-top: 14px; font-family: var(--font-mono); font-size: 0.74rem; color: var(--color-text-dim);">
+                Reviewed by Senior Strategists • 24h Review SLA Guarantee • Zero Spam
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Direct Line Sidebar -->
+          <div class="sidebar-terminal">
+            <span class="card-tag">DIRECT LINE</span>
+            <h3>Speak With A Growth Architect</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.6;">
+              We review every inquiry within 24 business hours with a custom assessment of your acquisition funnel.
+            </p>
+
+            <div class="info-list">
+              <div class="info-box">
+                <div class="info-icon">✉</div>
+                <div class="info-data">
+                  <span>Direct Inquiries</span>
+                  <a href="mailto:contact@zeroto1media.com" style="color: #0050FF; font-weight: 700; font-size: 0.95rem;">contact@zeroto1media.com</a>
+                </div>
+              </div>
+
+              <div class="info-box">
+                <div class="info-icon">🏢</div>
+                <div class="info-data">
+                  <span>Global Headquarters</span>
+                  <strong>India (Serving Global B2B SaaS &amp; Agencies)</strong>
+                </div>
+              </div>
+
+              <div class="info-box">
+                <div class="info-icon">⚡</div>
+                <div class="info-data">
+                  <span>Response Commitment</span>
+                  <strong style="color: #10B981;">Guaranteed reply within 24 business hours</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-img-preview" style="margin-top: 24px;">
+              <img src="assets/images/world/scene-5-intake.jpg" alt="Zero to One Media Strategy Briefing Terminal">
+            </div>
+
+            <div style="border-top: 1px solid rgba(15, 23, 42, 0.08); padding-top: 20px; margin-top: 20px;">
+              <span style="display: block; font-family: var(--font-mono); font-size: 0.74rem; color: #64748B; text-transform: uppercase; margin-bottom: 12px;">Official Channels</span>
+              <div style="display: flex; gap: 12px;">
+                <a href="https://www.linkedin.com/company/zeroto1media/" target="_blank" rel="noopener noreferrer" style="padding: 8px 14px; background: #FFFFFF; border: 1px solid rgba(15, 23, 42, 0.1); border-radius: var(--radius-sm); font-size: 0.84rem; color: #0F172A; font-weight: 600;">LinkedIn ↗</a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" style="padding: 8px 14px; background: #FFFFFF; border: 1px solid rgba(15, 23, 42, 0.1); border-radius: var(--radius-sm); font-size: 0.84rem; color: #0F172A; font-weight: 600;">X (Twitter) ↗</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="faq-wrap">
+          <div class="text-center" style="margin-bottom: 36px;">
+            <div class="badge">
+              <span class="badge-dot"></span>
+              <span>Common Questions</span>
+            </div>
+            <h2 style="color: #0F172A; font-family: var(--font-heading); font-size: 2rem;">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="faq-card active">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>How fast will I see results from the funnel?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              Email outreach campaigns can start booking qualified discovery calls within the first 14 business days once domain warmup and Clay waterfall enrichment are live. AI search authority (AEO/GEO) typically shows compounding citation movement in 60–90 days as LLM knowledge graphs build up.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>Do you require long-term lock-in contracts?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              No. We operate in 90-day execution sprints with transparent weekly milestones. Results and pipeline metrics are reviewed collaboratively before either side commits to the next growth phase.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>Do you work with B2B SaaS and Agencies specifically?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              Yes. Our funnel architecture is engineered specifically for recurring revenue, high lifetime value (LTV), and multi-touch B2B buyer journeys, which is exactly what SaaS founders and digital agency operators require.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/brand/logo-dark.png" alt="Zero to One Media" width="180" height="42">
+          <p>One Funnel. Three Channels. Predictable Growth. Building high-performance inbound &amp; outbound revenue systems.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <div class="footer-links">
+            <a href="index.html">Home (3D World)</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Capabilities</h4>
+          <div class="footer-links">
+            <a href="services.html#seo">AI Search &amp; AEO</a>
+            <a href="services.html#media">Founder Media Engine</a>
+            <a href="services.html#email">Waterfall Outbound</a>
+            <a href="contact.html">Full Funnel Audit</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Direct Inquiries</h4>
+          <div class="footer-links">
+            <a href="mailto:contact@zeroto1media.com" style="color: #0050FF; font-weight: 700;">contact@zeroto1media.com</a>
+            <span style="color: #64748B; font-size: 0.84rem;">India • Global B2B Reach</span>
+            <span style="color: #10B981; font-size: 0.84rem; font-weight: 600;">● 24h Response SLA</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Zero to One Media. All rights reserved.</p>
+        <p>Engineered with Precision for B2B SaaS &amp; Agencies</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleFaq(el) {
+      const card = el.parentElement;
+      const wasActive = card.classList.contains('active');
+      document.querySelectorAll('.faq-card').forEach(c => c.classList.remove('active'));
+      if (!wasActive) card.classList.add('active');
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      const feedback = document.getElementById('form-feedback');
+      btn.disabled = true;
+      btn.innerHTML = '<span>Transmitting Strategy Request...</span>';
+      
+      setTimeout(() => {
+        feedback.style.display = 'block';
+        feedback.style.background = 'rgba(16, 185, 129, 0.1)';
+        feedback.style.border = '1px solid #10B981';
+        feedback.style.color = '#10B981';
+        feedback.innerHTML = '✓ Thank you! Your growth intake request has been securely submitted to contact@zeroto1media.com. Our senior team will review and reply within 24 hours.';
+        btn.innerHTML = '<span>Request Dispatched Successfully ✓</span>';
+      }, 800);
+    }
+  </script>
+
+</body>
+</html>

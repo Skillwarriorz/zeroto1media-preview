@@ -1,0 +1,15 @@
+<svg width="240" height="72" viewBox="0 0 240 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stylized Z Symbol in Electric Blue -->
+  <g transform="translate(6, 10)">
+    <path d="M 0 10 C 0 4.477 4.477 0 10 0 L 32 0 C 35.314 0 38 2.686 38 6 C 38 7.712 37.269 9.336 36 10.467 L 14.5 28.5 L 32 28.5 C 35.314 28.5 38 31.186 38 34.5 C 38 37.814 35.314 40.5 32 40.5 L 6 40.5 C 2.686 40.5 0 37.814 0 34.5 C 0 32.788 0.731 31.164 2 30.033 L 23.5 12 L 10 12 C 4.477 12 0 7.523 0 2 Z" fill="#0050FF" />
+  </g>
+
+  <!-- "ero to" in Rich Obsidian -->
+  <text x="52" y="44" fill="#0A0D14" font-family="'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">ero to</text>
+  
+  <!-- "1" in Electric Blue -->
+  <text x="162" y="44" fill="#0050FF" font-family="'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="35" font-weight="900">1</text>
+  
+  <!-- "m e d i a" with tracking -->
+  <text x="110" y="64" fill="#475569" font-family="'Outfit', -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="6" text-anchor="middle">media</text>
+</svg>

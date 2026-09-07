@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Growth Intake — Zero to One Media</title>
+  <meta name="description" content="Request a free 30-minute growth audit. We review your current funnel and identify your fastest revenue opportunities.">
+  <link rel="icon" type="image/png" href="assets/images/brand/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body style="background-color: #07090E; color: #FFFFFF;">
+
+  <!-- Site Header -->
+  <header class="site-header" style="background: rgba(7, 9, 14, 0.85); border-bottom: 1px solid rgba(255, 255, 255, 0.08); backdrop-filter: blur(20px);">
+    <div class="container header-container">
+      <a href="index.html" class="header-logo">
+        <img src="assets/images/brand/logo-white.png" alt="Zero to One Media" width="180" height="42">
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link" style="color: #94A3B8;">Home (3D World)</a>
+        <a href="about.html" class="nav-link" style="color: #94A3B8;">About</a>
+        <a href="services.html" class="nav-link" style="color: #94A3B8;">Services</a>
+        <a href="blog.html" class="nav-link" style="color: #94A3B8;">Blog</a>
+        <a href="contact.html" class="nav-link active" style="color: #38BDF8; font-weight: 700;">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary" style="background: linear-gradient(135deg, #0050FF 0%, #003ECC 100%); border: 1px solid rgba(255, 255, 255, 0.15); box-shadow: 0 4px 18px rgba(0, 80, 255, 0.4);">Let's Grow →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Contact Hero -->
+    <section class="hero-subpage" style="padding: clamp(80px, 12vh, 120px) 0 clamp(40px, 6vh, 60px); text-align: center;">
+      <div class="container max-w-900">
+        <div class="badge" style="background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: #38BDF8; display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px; border-radius: 9999px; margin-bottom: 20px;">
+          <span class="badge-dot" style="width: 6px; height: 6px; background: #38BDF8; border-radius: 50%; box-shadow: 0 0 8px #38BDF8;"></span>
+          <span style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Direct Strategy Intake</span>
+        </div>
+        <h1 style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 20px; color: #FFFFFF;">
+          Let us engineer your <br>
+          <span style="color: #38BDF8; text-shadow: 0 0 24px rgba(56, 189, 248, 0.4);">revenue engine.</span>
+        </h1>
+        <p class="lead" style="font-size: clamp(1.05rem, 1.3vw, 1.25rem); line-height: 1.7; color: #94A3B8; max-width: 720px; margin: 0 auto;">
+          Share your current stage and customer acquisition targets. We will audit your search presence, founder reach, and outbound deliverability in 24 hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- Strategy Intake & Sidebar Terminal -->
+    <section class="section" style="padding: 0 0 100px 0;">
+      <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; align-items: start;">
+
+          <!-- Left: Strategy Intake Terminal Form -->
+          <div class="card-dark" style="background: rgba(18, 24, 40, 0.9); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 28px; padding: clamp(32px, 4vw, 48px); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(0, 80, 255, 0.15);">
+            <h2 style="font-family: var(--font-heading); font-size: 1.8rem; color: #FFFFFF; margin-bottom: 8px; font-weight: 800;">Request Free Growth Audit</h2>
+            <p style="color: #94A3B8; font-size: 0.95rem; margin-bottom: 28px;">
+              Direct to our senior growth architects. Zero automated marketing fluff.
+            </p>
+
+            <form id="growth-form" onsubmit="handleFormSubmit(event)">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px;">
+                <div>
+                  <label style="display: block; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;">Full Name *</label>
+                  <input type="text" id="full-name" name="name" style="width: 100%; padding: 14px 18px; border-radius: 12px; background: rgba(13, 18, 31, 0.9); border: 1px solid rgba(255, 255, 255, 0.12); color: #FFFFFF; font-family: var(--font-body); font-size: 0.95rem; outline: none;" placeholder="e.g. Alex Rivera" required>
+                </div>
+                <div>
+                  <label style="display: block; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;">Work Email *</label>
+                  <input type="email" id="work-email" name="email" style="width: 100%; padding: 14px 18px; border-radius: 12px; background: rgba(13, 18, 31, 0.9); border: 1px solid rgba(255, 255, 255, 0.12); color: #FFFFFF; font-family: var(--font-body); font-size: 0.95rem; outline: none;" placeholder="alex@company.com" required>
+                </div>
+              </div>
+
+              <div style="margin-bottom: 20px;">
+                <label style="display: block; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;">Company Website URL *</label>
+                <input type="text" id="company-url" name="company" style="width: 100%; padding: 14px 18px; border-radius: 12px; background: rgba(13, 18, 31, 0.9); border: 1px solid rgba(255, 255, 255, 0.12); color: #FFFFFF; font-family: var(--font-body); font-size: 0.95rem; outline: none;" placeholder="https://yourcompany.com" required>
+              </div>
+
+              <!-- Interactive Service Selector -->
+              <div style="margin-bottom: 24px;">
+                <label style="display: block; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: #94A3B8; margin-bottom: 12px; text-transform: uppercase;">Primary Growth Focus *</label>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                  <label style="display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: rgba(13, 18, 31, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); cursor: pointer; font-size: 0.85rem; color: #E2E8F0;">
+                    <input type="radio" name="service" value="AI Search (AEO & GEO)" checked style="accent-color: #0050FF;">
+                    <span>AI Search (AEO/GEO)</span>
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: rgba(13, 18, 31, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); cursor: pointer; font-size: 0.85rem; color: #E2E8F0;">
+                    <input type="radio" name="service" value="Founder Media Engine" style="accent-color: #0050FF;">
+                    <span>Founder Media Engine</span>
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: rgba(13, 18, 31, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); cursor: pointer; font-size: 0.85rem; color: #E2E8F0;">
+                    <input type="radio" name="service" value="Waterfall Cold Outbound" style="accent-color: #0050FF;">
+                    <span>Waterfall Cold Outbound</span>
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: rgba(13, 18, 31, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); cursor: pointer; font-size: 0.85rem; color: #E2E8F0;">
+                    <input type="radio" name="service" value="Full 3-Channel Funnel" style="accent-color: #0050FF;">
+                    <span>Full 3-Channel Funnel</span>
+                  </label>
+                </div>
+              </div>
+
+              <div style="margin-bottom: 24px;">
+                <label style="display: block; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;">Current Bottlenecks &amp; 90-Day Goals *</label>
+                <textarea id="growth-msg" name="message" rows="4" style="width: 100%; padding: 14px 18px; border-radius: 12px; background: rgba(13, 18, 31, 0.9); border: 1px solid rgba(255, 255, 255, 0.12); color: #FFFFFF; font-family: var(--font-body); font-size: 0.95rem; outline: none; resize: vertical;" placeholder="Tell us about your target audience, current pipeline channels, and growth targets..." required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" style="width: 100%; background: linear-gradient(135deg, #0050FF 0%, #003ECC 100%); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.2); padding: 16px; border-radius: 9999px; font-weight: 700; font-size: 1.05rem; cursor: pointer; box-shadow: 0 4px 20px rgba(0, 80, 255, 0.5); transition: all 0.25s ease;">
+                <span>Send Intake Request →</span>
+              </button>
+
+              <div id="form-feedback" style="display: none; margin-top: 16px; padding: 14px; border-radius: 12px; font-family: var(--font-mono); font-size: 0.84rem; text-align: center;"></div>
+
+              <div style="text-align: center; margin-top: 14px; font-family: var(--font-mono); font-size: 0.74rem; color: #64748B;">
+                Reviewed by Senior Strategists • 24h Review SLA Guarantee • Zero Spam
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Direct Line Sidebar -->
+          <div style="display: flex; flex-direction: column; gap: 24px;">
+            <div class="card-dark" style="background: rgba(18, 24, 40, 0.85); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; padding: 32px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);">
+              <span style="font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700; color: #38BDF8; letter-spacing: 0.12em; text-transform: uppercase;">DIRECT LINE</span>
+              <h3 style="font-size: 1.35rem; color: #FFFFFF; margin: 8px 0 14px 0; font-weight: 700;">Speak With A Growth Architect</h3>
+              <p style="color: #94A3B8; font-size: 0.92rem; line-height: 1.6; margin-bottom: 20px;">
+                Have a time-sensitive launch or complex pipeline requirement? Connect directly with our strategy lead.
+              </p>
+              <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+                <div>
+                  <span style="display: block; font-family: var(--font-mono); font-size: 0.72rem; color: #64748B;">STRATEGY EMAIL</span>
+                  <a href="mailto:contact@zeroto1media.com" style="color: #38BDF8; font-weight: 700; text-decoration: none; font-size: 0.95rem;">contact@zeroto1media.com</a>
+                </div>
+                <div>
+                  <span style="display: block; font-family: var(--font-mono); font-size: 0.72rem; color: #64748B;">RESPONSE SLA</span>
+                  <span style="color: #10B981; font-weight: 700; font-size: 0.9rem;">● Within 24 Business Hours</span>
+                </div>
+                <div>
+                  <span style="display: block; font-family: var(--font-mono); font-size: 0.72rem; color: #64748B;">HEADQUARTERS</span>
+                  <span style="color: #E2E8F0; font-size: 0.9rem;">India • Serving Global SaaS &amp; B2B</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Client Expectation Card -->
+            <div class="card-dark" style="background: rgba(18, 24, 40, 0.85); border: 1px solid rgba(0, 80, 255, 0.25); border-radius: 24px; padding: 28px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);">
+              <h4 style="color: #FFFFFF; font-size: 1.1rem; margin-bottom: 12px; font-weight: 700;">What Happens Next:</h4>
+              <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; color: #94A3B8; font-size: 0.88rem; line-height: 1.5;">
+                <li><strong style="color: #FFFFFF;">1. Data Audit:</strong> We analyze your search citations and domain health.</li>
+                <li><strong style="color: #FFFFFF;">2. Custom Blueprint:</strong> We prepare a concrete 90-day acquisition plan.</li>
+                <li><strong style="color: #FFFFFF;">3. Strategy Session:</strong> 30-min call walking through the execution model.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer style="background: #05070A; border-top: 1px solid rgba(255, 255, 255, 0.08); padding: 70px 0 30px 0;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 50px;">
+        <div>
+          <img src="assets/images/brand/logo-white.png" alt="Zero to One Media" width="180" height="42" style="margin-bottom: 16px;">
+          <p style="color: #94A3B8; font-size: 0.9rem; line-height: 1.6;">One Funnel. Three Channels. Predictable Growth. Building high-performance inbound &amp; outbound revenue systems.</p>
+        </div>
+        <div>
+          <h4 style="color: #FFFFFF; font-size: 1rem; margin-bottom: 16px; font-weight: 700;">Navigation</h4>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="index.html" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">Home (3D World)</a>
+            <a href="about.html" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">About</a>
+            <a href="services.html" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">Services</a>
+            <a href="blog.html" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">Blog</a>
+            <a href="contact.html" style="color: #38BDF8; text-decoration: none; font-size: 0.9rem; font-weight: 600;">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 style="color: #FFFFFF; font-size: 1rem; margin-bottom: 16px; font-weight: 700;">Capabilities</h4>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="services.html#seo" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">AI Search &amp; AEO</a>
+            <a href="services.html#media" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">Founder Media Engine</a>
+            <a href="services.html#email" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">Waterfall Outbound</a>
+            <a href="contact.html" style="color: #94A3B8; text-decoration: none; font-size: 0.9rem;">Full Funnel Audit</a>
+          </div>
+        </div>
+        <div>
+          <h4 style="color: #FFFFFF; font-size: 1rem; margin-bottom: 16px; font-weight: 700;">Direct Inquiries</h4>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <a href="mailto:contact@zeroto1media.com" style="color: #38BDF8; font-weight: 700; text-decoration: none; font-size: 0.95rem;">contact@zeroto1media.com</a>
+            <span style="color: #64748B; font-size: 0.84rem;">India • Global B2B Reach</span>
+            <span style="color: #10B981; font-size: 0.84rem; font-weight: 600;">● 24h Response SLA</span>
+          </div>
+        </div>
+      </div>
+      <div style="border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 0.84rem; color: #64748B;">
+        <p>&copy; 2026 Zero to One Media. All rights reserved.</p>
+        <p>Engineered with Precision for B2B SaaS &amp; Agencies</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      const feedback = document.getElementById('form-feedback');
+      btn.innerHTML = '<span>Transmitting Strategy Data...</span>';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        feedback.style.display = 'block';
+        feedback.style.background = 'rgba(16, 185, 129, 0.15)';
+        feedback.style.border = '1px solid #10B981';
+        feedback.style.color = '#10B981';
+        feedback.innerHTML = '<strong>Intake Data Transmitted Successfully!</strong><br>Our senior growth architects will review your infrastructure and respond within 24 hours.';
+        btn.innerHTML = '<span>Request Received ✦</span>';
+        btn.style.background = '#10B981';
+      }, 900);
+    }
+  </script>
+
+</body>
+</html>

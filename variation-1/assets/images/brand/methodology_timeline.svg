@@ -1,0 +1,52 @@
+<svg width="760" height="280" viewBox="0 0 760 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="methodBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E131F" />
+      <stop offset="100%" stop-color="#161C2C" />
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="280" rx="20" fill="url(#methodBg)" stroke="#232B3E" stroke-width="1.5"/>
+
+  <!-- Horizontal Timeline Connecting Bar -->
+  <line x1="80" y1="60" x2="680" y2="60" stroke="#0050FF" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Phase 1: Days 1-30 -->
+  <g transform="translate(60, 36)">
+    <circle cx="24" cy="24" r="20" fill="#0050FF" stroke="#60A5FA" stroke-width="2"/>
+    <text x="24" y="30" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800" text-anchor="middle">01</text>
+    <rect x="-10" y="58" width="180" height="140" rx="12" fill="#151A27" stroke="#232B3E" stroke-width="1.5"/>
+    <text x="80" y="80" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" text-anchor="middle">DAYS 01 — 30</text>
+    <text x="80" y="102" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" text-anchor="middle">Audit &amp; Infra</text>
+    <text x="10" y="126" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">• Full SEO crawl audit</text>
+    <text x="10" y="144" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">• Domain inbox warming</text>
+    <text x="10" y="162" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">• ICP data mapping</text>
+    <text x="10" y="180" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="9">Infra Ready ✓</text>
+  </g>
+
+  <!-- Phase 2: Days 31-60 -->
+  <g transform="translate(290, 36)">
+    <circle cx="24" cy="24" r="20" fill="#0050FF" stroke="#60A5FA" stroke-width="2"/>
+    <text x="24" y="30" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800" text-anchor="middle">02</text>
+    <rect x="-10" y="58" width="180" height="140" rx="12" fill="#151A27" stroke="#232B3E" stroke-width="1.5"/>
+    <text x="80" y="80" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" text-anchor="middle">DAYS 31 — 60</text>
+    <text x="80" y="102" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" text-anchor="middle">Channel Activation</text>
+    <text x="10" y="126" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">• Daily outbound live</text>
+    <text x="10" y="144" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">• Multi-media publishing</text>
+    <text x="10" y="162" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">• AI search schema live</text>
+    <text x="10" y="180" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="9">First Demos Booked ✓</text>
+  </g>
+
+  <!-- Phase 3: Days 61-90 -->
+  <g transform="translate(520, 36)">
+    <circle cx="24" cy="24" r="20" fill="#0050FF" stroke="#60A5FA" stroke-width="2"/>
+    <text x="24" y="30" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800" text-anchor="middle">03</text>
+    <rect x="-10" y="58" width="180" height="140" rx="12" fill="#0050FF" fill-opacity="0.2" stroke="#0050FF" stroke-width="1.5"/>
+    <text x="80" y="80" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800" text-anchor="middle">DAYS 61 — 90</text>
+    <text x="80" y="102" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" text-anchor="middle">Compounding Scale</text>
+    <text x="10" y="126" fill="#DBEAFE" font-family="'Inter', sans-serif" font-size="10">• Rank velocity gains</text>
+    <text x="10" y="144" fill="#DBEAFE" font-family="'Inter', sans-serif" font-size="10">• Outbound copy scale</text>
+    <text x="10" y="162" fill="#DBEAFE" font-family="'Inter', sans-serif" font-size="10">• 90-Day growth review</text>
+    <text x="10" y="180" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700">Predictable Revenue 🚀</text>
+  </g>
+</svg>
