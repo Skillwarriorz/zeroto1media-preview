@@ -51,9 +51,10 @@
   });
 
   // Contact form
-  // Submissions go to the Cloudflare Worker in workers/contact-form (the form's action URL), which emails them to the agency inbox.
-  // Until that address is set, the form falls back to the visitor's email app.
+  // Submissions go to /contact.php on the web host, which emails them to the agency inbox.
+  // If the form's action is not a real address (for example in the preview), it falls back to the visitor's email app.
   var form = document.getElementById('contactForm');
+  if (form && form._t) form._t.value = String(Date.now());
   if (form) form.addEventListener('submit', function (e) {
     e.preventDefault();
     var msg = document.getElementById('formMsg'), f = this, btn = f.querySelector('button[type="submit"]');
