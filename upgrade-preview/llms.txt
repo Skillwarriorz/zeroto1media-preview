@@ -1,0 +1,17 @@
+# Zeroto1Media
+
+> Zeroto1Media is a digital marketing agency based in Lucknow, Uttar Pradesh, India. It helps Indian businesses and creators grow with SEO, AEO, GEO, Google Business Profile, social media marketing, content writing, video, graphic design, Meta ads, Google Ads and AI creative production.
+
+## Key pages
+- [Services](https://zeroto1media.com/services/): all services with a page for each
+- [AI Creative Studio](https://zeroto1media.com/ai-creative-studio): fixed-price AI product photography, AI fashion shoots and AI video packages (from Rs 4,999 per project)
+- [Results](https://zeroto1media.com/results): case studies with figures and the period each covers
+- [Work](https://zeroto1media.com/work): ad creatives, social posts, reels and thumbnails
+- [About](https://zeroto1media.com/about): who we are and how we work
+- [Locations](https://zeroto1media.com/locations/): Lucknow, Bangalore and Jaipur
+- [FAQ](https://zeroto1media.com/faq): common questions answered
+
+## Contact
+- Email: contact@zeroto1media.com
+- WhatsApp: +91 99197 06572 (messages only)
+- Based in: Lucknow, Uttar Pradesh, India

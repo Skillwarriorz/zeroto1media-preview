@@ -6,7 +6,7 @@
 
   // Mobile menu
   var btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
-  if (btn && links) btn.addEventListener('click', function () { links.classList.toggle('open'); });
+  if (btn && links) btn.addEventListener('click', function () { var open = links.classList.toggle('open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); });
   if (links) links.querySelectorAll('a').forEach(function (a) {
     a.addEventListener('click', function () { links.classList.remove('open'); });
   });
@@ -94,4 +94,59 @@
 
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
+})();
+
+// Contact shortcuts: click tracking (GA4, only if it is installed) and the chat helper
+(function () {
+  var WA = '919919706572';
+  var waLink = function (text) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text); };
+
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-track]') : null;
+    if (el && typeof window.gtag === 'function') window.gtag('event', 'contact_click', { method: el.getAttribute('data-track') });
+  });
+
+  var QA = [
+    { q: 'What services do you offer?', a: 'SEO, AEO, GEO, Google Business Profile, social media marketing, content writing, video generation and editing, graphic design, Meta ads and Google Ads, plus AI product photos, fashion shoots and video in our AI Creative Studio.', link: ['See all services', '/zeroto1media-preview/upgrade-preview/services/'] },
+    { q: 'How much does it cost?', a: 'Our AI Creative Studio has fixed packages from \u20b94,999 per project. For SEO, social media and ads we quote after a free audit, because it depends on your goals, city and competition.', link: ['See AI packages', '/zeroto1media-preview/upgrade-preview/ai-creative-studio'] },
+    { q: 'Where are you based?', a: 'We are based in Lucknow, Uttar Pradesh, and work with businesses and creators across India, including Bangalore and Jaipur.', link: ['Our locations', '/zeroto1media-preview/upgrade-preview/locations/'] },
+    { q: 'How do I get started?', a: 'Message us on WhatsApp or send the contact form. We reply within 24 hours with a free growth audit of your page or website.', link: ['Open the contact form', '/zeroto1media-preview/upgrade-preview/contact'] },
+    { q: 'Do you guarantee rankings?', a: 'No. Nobody can honestly guarantee rankings or lead numbers. We share monthly Search Console, Meta and GA4 reports so you can see the progress yourself.', link: ['See real results', '/zeroto1media-preview/upgrade-preview/results'] }
+  ];
+
+  var fab = document.createElement('button');
+  fab.className = 'chat-fab'; fab.type = 'button'; fab.setAttribute('aria-expanded', 'false'); fab.setAttribute('aria-controls', 'chatPanel');
+  fab.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Chat with us</span>';
+  var panel = document.createElement('div');
+  panel.className = 'chat-panel'; panel.id = 'chatPanel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Chat with Zeroto1Media');
+  panel.innerHTML = '<div class="chat-head"><div><b>Zeroto1Media</b><small>Quick answers, or message us on WhatsApp</small></div><button type="button" aria-label="Close chat">\u00d7</button></div>' +
+    '<div class="chat-body" aria-live="polite"></div>' +
+    '<div class="chat-foot"><a class="btn btn-wa" target="_blank" rel="noopener" data-track="whatsapp_chat" href="' + waLink('Hi Zeroto1Media, I have a question.') + '">Chat on WhatsApp</a></div>';
+  document.body.appendChild(panel); document.body.appendChild(fab);
+
+  var body = panel.querySelector('.chat-body');
+  function msg(text, me, link) {
+    var d = document.createElement('div'); d.className = 'chat-msg' + (me ? ' me' : ''); d.textContent = text;
+    if (link) { d.appendChild(document.createElement('br')); var a = document.createElement('a'); a.href = link[1]; a.textContent = link[0] + ' \u2192'; a.style.cssText = 'color:var(--blue);font-weight:600'; d.appendChild(a); }
+    body.appendChild(d); body.scrollTop = body.scrollHeight;
+  }
+  function questions() {
+    var wrap = document.createElement('div'); wrap.className = 'chat-q';
+    QA.forEach(function (item) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = item.q;
+      b.addEventListener('click', function () { msg(item.q, true); msg(item.a, false, item.link); body.appendChild(wrap); body.scrollTop = body.scrollHeight; });
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  msg('Hi! Ask a quick question below, or message us on WhatsApp and a real person will reply.', false);
+  questions();
+
+  function setOpen(open) {
+    panel.classList.toggle('open', open); fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) panel.querySelector('.chat-head button').focus(); else fab.focus();
+  }
+  fab.addEventListener('click', function () { setOpen(!panel.classList.contains('open')); });
+  panel.querySelector('.chat-head button').addEventListener('click', function () { setOpen(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel.classList.contains('open')) setOpen(false); });
 })();
