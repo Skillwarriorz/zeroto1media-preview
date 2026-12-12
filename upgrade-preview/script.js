@@ -11,14 +11,16 @@
     a.addEventListener('click', function () { links.classList.remove('open'); });
   });
 
-  // Count-up numbers
+  // Count-up numbers (about 12 updates a second is plenty and keeps the page responsive)
   function countUp(el) {
     var end = parseFloat(el.dataset.count), dec = +(el.dataset.decimals || 0), suf = el.dataset.suffix || '';
-    var t0 = null, dur = 1600;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { el.textContent = end.toFixed(dec) + suf; return; }
+    var t0 = null, dur = 1400, lastDraw = 0;
     function step(t) {
       if (!t0) t0 = t;
       var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = (end * e).toFixed(dec) + suf;
+      if (p === 1 || t - lastDraw > 80) { el.textContent = (end * e).toFixed(dec) + suf; lastDraw = t; }
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -150,4 +152,34 @@
   fab.addEventListener('click', function () { setOpen(!panel.classList.contains('open')); });
   panel.querySelector('.chat-head button').addEventListener('click', function () { setOpen(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel.classList.contains('open')) setOpen(false); });
+})();
+
+// Video pop-up: reels play on the site instead of sending visitors to another website
+(function () {
+  var links = document.querySelectorAll('a.reel[data-video]');
+  if (!links.length) return;
+  var dlg = document.createElement('dialog');
+  dlg.className = 'video-dialog'; dlg.setAttribute('aria-label', 'Video player');
+  dlg.innerHTML = '<button type="button" class="video-close" aria-label="Close video">\u00d7</button><video controls playsinline preload="none"></video><p class="video-title"></p>';
+  document.body.appendChild(dlg);
+  var v = dlg.querySelector('video'), title = dlg.querySelector('.video-title'), close = dlg.querySelector('.video-close'), last = null;
+  function open(a) {
+    last = a; v.poster = a.getAttribute('data-poster') || ''; v.src = a.getAttribute('data-video'); title.textContent = a.getAttribute('data-title') || '';
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function shut() {
+    v.pause(); v.removeAttribute('src'); v.load();
+    if (dlg.close) dlg.close(); else dlg.removeAttribute('open');
+    if (last) last.focus();
+  }
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); open(a);
+      if (typeof window.gtag === 'function') window.gtag('event', 'video_play', { video: a.getAttribute('data-title') });
+    });
+  });
+  close.addEventListener('click', shut);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) shut(); });
+  dlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
 })();
