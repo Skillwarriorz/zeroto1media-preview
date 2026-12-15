@@ -40,6 +40,20 @@
   } else {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
   }
+  // Safety net: anything at or above the bottom of the screen is shown, even if the observer missed it
+  // (fast scrolling or a slow phone can skip frames), and everything shows after a few seconds.
+  function revealPassed() {
+    var limit = window.innerHeight * 0.98;
+    document.querySelectorAll('.reveal:not(.in), .hero-stat:not(.in)').forEach(function (el) {
+      if (el.getBoundingClientRect().top < limit) { el.classList.add('in'); el.querySelectorAll('[data-count]').forEach(countUp); }
+    });
+  }
+  var ticking = false;
+  function onScroll() { if (ticking) return; ticking = true; requestAnimationFrame(function () { ticking = false; revealPassed(); }); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('hashchange', onScroll);
+  window.addEventListener('load', function () { revealPassed(); setTimeout(function () { document.querySelectorAll('.reveal:not(.in)').forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight * 3) el.classList.add('in'); }); }, 2500); });
 
   // Work filters
   var filters = document.getElementById('filters');
